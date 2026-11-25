@@ -1,0 +1,5 @@
+# Core package: Python standard library only (sqlite3 with FTS5).
+# Needed for tests, figures and the PDF report:
+pytest>=7
+matplotlib>=3.7
+reportlab>=4
