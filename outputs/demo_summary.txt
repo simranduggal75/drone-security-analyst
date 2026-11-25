@@ -1,0 +1,43 @@
+From 00:00 to 23:40 the drone analysed 37 frames, saw 3 vehicles, 3 people, 1 animal, 2 hazards, and raised 15 alert(s) (4 critical; most serious: Possible intrusion at Perimeter Fence, 22:29); unknown vehicle Blue Ford F150 (2 visits).
+
+Objects seen:
+  - Person (dark hoodie) [person] - 2 visit(s), 9 frame(s), first 00:00, last 22:29, last zone Backyard
+  - Fox [animal] - 1 visit(s), 2 frame(s), first 03:10, last 03:10, last zone Shed
+  - Silver Honda Civic [vehicle] - 2 visit(s), 4 frame(s), first 06:45, last 17:30, last zone Garage (known/allow-listed)
+  - White Amazon van [vehicle] - 1 visit(s), 3 frame(s), first 08:30, last 08:31, last zone Driveway
+  - Person (uniform) [person] - 1 visit(s), 3 frame(s), first 08:30, last 08:31, last zone Driveway
+  - Blue Ford F150 [vehicle] - 2 visit(s), 7 frame(s), first 12:00, last 15:55, last zone Main Gate
+  - Person (grey jacket) [person] - 1 visit(s), 2 frame(s), first 12:10, last 12:20, last zone Main Gate
+  - Smoke [hazard] - 1 visit(s), 2 frame(s), first 23:40, last 23:40, last zone Shed
+  - Fire [hazard] - 1 visit(s), 1 frame(s), first 23:40, last 23:40, last zone Shed
+
+Alerts (most severe first):
+  - [CRITICAL] Drone battery critical (9%), 14:35
+  - [CRITICAL] Possible intrusion at Perimeter Fence, 22:29: "Person in dark hoodie climbing over perimeter fence into backyard"
+  - [CRITICAL] Smoke detected at Shed, 23:40
+  - [CRITICAL] Fire detected at Shed, 23:40
+  - [HIGH] Person (dark hoodie) detected at Main Gate after hours, 00:00
+  - [HIGH] Person (dark hoodie) loitering at Main Gate, 00:01 (60s in place, night)
+  - [HIGH] Person (dark hoodie) detected at Perimeter Fence after hours, 22:28
+  - [HIGH] Previously flagged Person (dark hoodie) has returned to Perimeter Fence, 22:28 (visit 2 today: 00:00, 22:28)
+  - [HIGH] Suspicious behaviour at Perimeter Fence, 22:28: "Person in dark hoodie crouching near perimeter fence, looking around"
+  - [WARNING] Drone altitude 85 m outside 5-60 m band, 10:05
+  - [WARNING] Drone 188 m from dock, outside 150 m geofence, 10:05
+  - [WARNING] Drone GPS fix lost, 10:06
+  - [WARNING] Drone battery low (19%), 14:30
+  - [WARNING] Blue Ford F150 entered 2 times today (12:00, 15:40)
+  - [WARNING] Main Gate has been open for 10 min, 19:10
+
+Hour by hour:
+  00:00 - 5 frame(s), 2 alert(s); Person (dark hoodie) spotted at Main Gate, 00:00; Person (dark hoodie) loitering at Main Gate, 00:01
+  03:00 - 2 frame(s), 0 alert(s); Fox spotted at Backyard, 03:10
+  06:00 - 2 frame(s), 0 alert(s); Silver Honda Civic spotted at Garage, 06:45
+  08:00 - 4 frame(s), 0 alert(s); White Amazon van spotted at Driveway, 08:30; Person (uniform) spotted at Front Door, 08:30; Person (uniform) carrying items at Front Door, 08:30
+  10:00 - 4 frame(s), 3 alert(s)
+  12:00 - 4 frame(s), 0 alert(s); Blue Ford F150 spotted at Garage, 12:00; Person (grey jacket) spotted at Garage, 12:10; Person (grey jacket) carrying items at Garage, 12:10
+  14:00 - 2 frame(s), 2 alert(s)
+  15:00 - 3 frame(s), 1 alert(s); Blue Ford F150 returned to Main Gate, 15:40 (visit #2 today)
+  17:00 - 2 frame(s), 0 alert(s); Silver Honda Civic returned to Main Gate, 17:30 (visit #2 today)
+  19:00 - 3 frame(s), 1 alert(s); Main Gate found open, 19:00
+  22:00 - 4 frame(s), 4 alert(s); Person (dark hoodie) returned to Perimeter Fence, 22:28 (visit #2 today); Person (dark hoodie) behaving suspiciously at Perimeter Fence, 22:28; Person (dark hoodie) attempting to breach the perimeter at Perimeter Fence, 22:29
+  23:00 - 2 frame(s), 2 alert(s); Smoke detected at Shed, 23:40; Fire detected at Shed, 23:40

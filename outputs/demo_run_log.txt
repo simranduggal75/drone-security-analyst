@@ -1,0 +1,102 @@
+[00:00:00] frame 1    Main Gate        alt 30m bat 97%  | Person (dark hoodie) (stationary)
+    LOG    Person (dark hoodie) spotted at Main Gate, 00:00
+    ALERT  [HIGH] Person (dark hoodie) detected at Main Gate after hours, 00:00
+           -> Verify against the visitor/vendor schedule; if unexpected, send the drone for a closer pass and notify the on-call guard.
+[00:00:30] frame 2    Main Gate        alt 30m bat 97%  | Person (dark hoodie) (stationary)
+[00:01:00] frame 3    Main Gate        alt 30m bat 96%  | Person (dark hoodie) (loiter)
+    LOG    Person (dark hoodie) loitering at Main Gate, 00:01
+    ALERT  [HIGH] Person (dark hoodie) loitering at Main Gate, 00:01 (60s in place, night)
+           -> Dispatch security or trigger the audio deterrent at Main Gate; keep the drone on station and save the clip from the first sighting.
+[00:01:30] frame 4    Perimeter Fence  alt 30m bat 96%  | Person (dark hoodie) (moving)
+    LOG    Person (dark hoodie) moved from Main Gate to Perimeter Fence, 00:01
+[00:02:00] frame 5    Perimeter Fence  alt 30m bat 96%  | Person (dark hoodie) (exit)
+    LOG    Person (dark hoodie) left Perimeter Fence, 00:02
+[03:10:00] frame 6    Backyard         alt 30m bat 100%  | Fox (moving)
+    LOG    Fox spotted at Backyard, 03:10
+[03:10:30] frame 7    Backyard         alt 30m bat 100%  | Fox (moving)
+    LOG    Fox moved from Backyard to Shed, 03:10
+[06:45:00] frame 8    Garage           alt 30m bat 100%  | Silver Honda Civic (exit)
+    LOG    Silver Honda Civic spotted at Garage, 06:45
+    LOG    Silver Honda Civic left Garage, 06:45
+[06:45:30] frame 9    Main Gate        alt 30m bat 100%  | Silver Honda Civic (exit)
+[08:30:00] frame 10   Driveway         alt 30m bat 100%  | White Amazon van (enter)
+    LOG    White Amazon van spotted at Driveway, 08:30
+[08:30:30] frame 11   Front Door       alt 30m bat 100%  | Person (uniform) (carrying), White Amazon van (parked)
+    LOG    Person (uniform) spotted at Front Door, 08:30
+    LOG    Person (uniform) carrying items at Front Door, 08:30
+[08:31:00] frame 12   Front Door       alt 30m bat 100%  | Person (uniform) (exit)
+    LOG    Person (uniform) left Front Door, 08:31
+[08:31:30] frame 13   Driveway         alt 30m bat 100%  | Person (uniform) (exit), White Amazon van (exit)
+    LOG    White Amazon van left Driveway, 08:31
+[10:05:00] frame 14   Perimeter Fence  alt 85m bat 100%  | nothing of interest
+    ALERT  [WARNING] Drone altitude 85 m outside 5-60 m band, 10:05
+           -> Command the drone back inside the permitted altitude band and review the flight plan.
+[10:05:30] frame 15   Perimeter Fence  alt 30m bat 100%  | nothing of interest
+    ALERT  [WARNING] Drone 188 m from dock, outside 150 m geofence, 10:05
+           -> Command return-to-dock; investigate GPS drift or an incorrect waypoint.
+[10:06:00] frame 16   Perimeter Fence  alt 30m bat 100%  | nothing of interest
+    ALERT  [WARNING] Drone GPS fix lost, 10:06
+           -> Hold position or return-to-dock using visual navigation; inspect the GPS receiver after landing.
+[10:06:30] frame 17   Perimeter Fence  alt 30m bat 100%  | nothing of interest
+[12:00:00] frame 18   Garage           alt 30m bat 100%  | Blue Ford F150 (parked)
+    LOG    Blue Ford F150 spotted at Garage, 12:00
+[12:05:00] frame 19   Garage           alt 30m bat 100%  | Blue Ford F150 (parked)
+[12:10:00] frame 20   Garage           alt 30m bat 100%  | Blue Ford F150 (stationary), Person (grey jacket) (carrying)
+    LOG    Person (grey jacket) spotted at Garage, 12:10
+    LOG    Person (grey jacket) carrying items at Garage, 12:10
+[12:20:00] frame 21   Main Gate        alt 30m bat 100%  | Blue Ford F150 (exit), Person (grey jacket) (exit)
+    LOG    Blue Ford F150 moved from Garage to Main Gate, 12:20
+    LOG    Blue Ford F150 left Main Gate, 12:20
+    LOG    Person (grey jacket) moved from Garage to Main Gate, 12:20
+    LOG    Person (grey jacket) left Main Gate, 12:20
+[14:30:00] frame 22   Driveway         alt 30m bat 19%  | nothing of interest
+    ALERT  [WARNING] Drone battery low (19%), 14:30
+           -> Return the drone to the dock to charge; reschedule the remaining patrol legs.
+[14:35:00] frame 23   Driveway         alt 30m bat 9%  | nothing of interest
+    ALERT  [CRITICAL] Drone battery critical (9%), 14:35
+           -> Return the drone to the dock to charge; reschedule the remaining patrol legs.
+[15:40:00] frame 24   Main Gate        alt 30m bat 100%  | Blue Ford F150 (enter)
+    LOG    Blue Ford F150 returned to Main Gate, 15:40 (visit #2 today)
+    ALERT  [WARNING] Blue Ford F150 entered 2 times today (12:00, 15:40)
+           -> Check whether this visitor is expected (contractor, delivery); if not, add to the watch list and review all earlier sightings.
+[15:40:30] frame 25   Driveway         alt 30m bat 100%  | Blue Ford F150 (parked)
+    LOG    Blue Ford F150 moved from Main Gate to Driveway, 15:40
+[15:55:00] frame 26   Main Gate        alt 30m bat 100%  | Blue Ford F150 (exit)
+    LOG    Blue Ford F150 moved from Driveway to Main Gate, 15:55
+    LOG    Blue Ford F150 left Main Gate, 15:55
+[17:30:00] frame 27   Main Gate        alt 30m bat 100%  | Silver Honda Civic (enter)
+    LOG    Silver Honda Civic returned to Main Gate, 17:30 (visit #2 today)
+[17:30:30] frame 28   Garage           alt 30m bat 100%  | Silver Honda Civic (parked)
+    LOG    Silver Honda Civic moved from Main Gate to Garage, 17:30
+[19:00:00] frame 29   Main Gate        alt 30m bat 100%  | Main Gate open (none)
+    LOG    Main Gate found open, 19:00
+[19:05:00] frame 30   Main Gate        alt 30m bat 100%  | Main Gate open (none)
+[19:10:00] frame 31   Main Gate        alt 30m bat 100%  | Main Gate open (none)
+    ALERT  [WARNING] Main Gate has been open for 10 min, 19:10
+           -> Ask the owner to close the gate remotely, or dispatch someone; check the footage for who left it open.
+[22:28:00] frame 32   Perimeter Fence  alt 30m bat 100%  | Person (dark hoodie) (moving)
+    LOG    Person (dark hoodie) returned to Perimeter Fence, 22:28 (visit #2 today)
+    ALERT  [HIGH] Person (dark hoodie) detected at Perimeter Fence after hours, 22:28
+           -> Verify against the visitor/vendor schedule; if unexpected, send the drone for a closer pass and notify the on-call guard.
+    ALERT  [HIGH] Previously flagged Person (dark hoodie) has returned to Perimeter Fence, 22:28 (visit 2 today: 00:00, 22:28)
+           -> Check whether this visitor is expected (contractor, delivery); if not, add to the watch list and review all earlier sightings.
+[22:28:30] frame 33   Perimeter Fence  alt 30m bat 100%  | Person (dark hoodie) (suspicious)
+    LOG    Person (dark hoodie) behaving suspiciously at Perimeter Fence, 22:28
+    ALERT  [HIGH] Suspicious behaviour at Perimeter Fence, 22:28: "Person in dark hoodie crouching near perimeter fence, looking around"
+           -> Escalate to the on-call guard, move the drone closer for identification, and prepare to escalate if behaviour continues.
+[22:29:00] frame 34   Perimeter Fence  alt 30m bat 100%  | Person (dark hoodie) (intrusion)
+    LOG    Person (dark hoodie) attempting to breach the perimeter at Perimeter Fence, 22:29
+    ALERT  [CRITICAL] Possible intrusion at Perimeter Fence, 22:29: "Person in dark hoodie climbing over perimeter fence into backyard"
+           -> Treat as a break-in attempt: alert security and police dispatch now, keep the drone tracking the subject, preserve footage.
+[22:29:30] frame 35   Backyard         alt 30m bat 100%  | Person (dark hoodie) (moving)
+    LOG    Person (dark hoodie) moved from Perimeter Fence to Backyard, 22:29
+[23:40:00] frame 36   Shed             alt 30m bat 100%  | Smoke (none)
+    LOG    Smoke detected at Shed, 23:40
+    ALERT  [CRITICAL] Smoke detected at Shed, 23:40
+           -> Possible fire/hazard: notify the property owner and emergency services immediately; do not send people into the area.
+[23:40:30] frame 37   Shed             alt 30m bat 100%  | Smoke (none), Fire (none)
+    LOG    Fire detected at Shed, 23:40
+    ALERT  [CRITICAL] Fire detected at Shed, 23:40
+           -> Possible fire/hazard: notify the property owner and emergency services immediately; do not send people into the area.
+
+Processed 37 frames in 0.02s (1616 fps, p95 1.10 ms/frame): 33 log events, 15 alerts. Index saved to outputs\demo.db
