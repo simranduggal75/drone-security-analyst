@@ -1,0 +1,8 @@
+# Short emergency stress scenario: several incidents inside five minutes, low battery included.
+# date: 2026-11-26
+02:00:00 | Main Gate | alt=30 bat=24 pos=40,60 | Red Toyota Camry parked at main gate
+02:00:30 | Main Gate | bat=19 | Man in black jacket peering at the garage; Red Toyota Camry parked at main gate
+02:01:00 | Garage | | Man in black jacket trying the door at garage
+02:01:30 | Garage | bat=9 | Man in black jacket forcing the door at garage
+02:02:00 | Shed | | Smoke rising from the shed
+02:02:30 | Shed | | Smoke and flames visible at shed

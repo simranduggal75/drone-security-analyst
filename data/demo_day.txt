@@ -1,0 +1,65 @@
+# Simulated day at the Maple Street Residence (docked drone, 14 patrol sorties).
+# Format:  time | zone the drone is observing | telemetry overrides (carry forward) | simulated VLM caption
+# Telemetry keys: alt (m), bat (%), spd (m/s), pos=x,y (m from dock), gps=0|1
+# date: 2026-11-26
+
+# ---- Sortie 1: midnight patrol. Expected: "Person loitering at Main Gate, 00:01" -----------------
+00:00:00 | Main Gate | alt=30 bat=97 spd=0 pos=40,60 | Person in dark hoodie standing at main gate, looking toward the house
+00:00:30 | Main Gate | bat=97 | Person in dark hoodie standing at main gate, not moving
+00:01:00 | Main Gate | bat=96 | Person in dark hoodie loitering at main gate
+00:01:30 | Perimeter Fence | pos=90,20 | Person in dark hoodie walking along perimeter fence
+00:02:00 | Perimeter Fence | | Person in dark hoodie leaves, no further activity
+
+# ---- Sortie 2: 03:10 wildlife (logged, no alert) ---------------------------------------------------
+03:10:00 | Backyard | bat=100 pos=-30,25 | Fox crossing the backyard
+03:10:30 | Backyard | | Fox moving toward the shed
+
+# ---- Sortie 3: 06:45 owner leaves for work (allow-listed vehicle, never alerts) ---------------------
+06:45:00 | Garage | bat=100 pos=-10,15 | Silver Honda Civic exits garage
+06:45:30 | Main Gate | pos=40,60 | Silver Honda Civic leaves through main gate
+
+# ---- Sortie 4: 08:30 parcel delivery (normal daytime activity) --------------------------------------
+08:30:00 | Driveway | bat=100 pos=20,30 | White Amazon van enters driveway
+08:30:30 | Front Door | | Delivery person in uniform carrying package to front door; White Amazon van parked at driveway
+08:31:00 | Front Door | | Delivery person in uniform carrying package, leaving it at front door
+08:31:30 | Driveway | | Delivery person in uniform exits; white Amazon van leaves driveway
+
+# ---- Sortie 5: 10:05 telemetry anomalies (altitude, geofence, GPS) ----------------------------------
+10:05:00 | Perimeter Fence | bat=100 alt=85 pos=100,40 | No activity along perimeter fence
+10:05:30 | Perimeter Fence | alt=30 pos=170,80 | No activity along perimeter fence
+10:06:00 | Perimeter Fence | pos=90,30 gps=0 | No activity along perimeter fence
+10:06:30 | Perimeter Fence | gps=1 | No activity along perimeter fence
+
+# ---- Sortie 6: 12:00 contractor truck, first visit. Expected log: "Blue Ford F150 spotted at Garage, 12:00"
+12:00:00 | Garage | bat=100 alt=30 pos=-10,15 | Blue Ford F150 truck parked at garage
+12:05:00 | Garage | | Blue Ford F150 truck parked at garage
+12:10:00 | Garage | | Man in grey jacket carrying toolbox from Blue Ford F150 truck into garage
+12:20:00 | Main Gate | pos=40,60 | Blue Ford F150 truck exits through main gate; Man in grey jacket leaves
+
+# ---- Sortie 7: 14:30 low battery escalation --------------------------------------------------------
+14:30:00 | Driveway | bat=19 pos=20,30 | No activity at driveway
+14:35:00 | Driveway | bat=9 | No activity at driveway
+
+# ---- Sortie 8: 15:40 the same truck returns -> "entered twice today" --------------------------------
+15:40:00 | Main Gate | bat=100 pos=40,60 | Blue Ford F150 truck enters through main gate
+15:40:30 | Driveway | pos=20,30 | Blue Ford F150 truck parked at driveway
+15:55:00 | Main Gate | pos=40,60 | Blue Ford F150 truck exits through main gate
+
+# ---- Sortie 9: 17:30 owner returns (allow-listed) ---------------------------------------------------
+17:30:00 | Main Gate | bat=100 | Silver Honda Civic enters through main gate
+17:30:30 | Garage | pos=-10,15 | Silver Honda Civic parked at garage
+
+# ---- Sortie 10: 19:00 gate left open for 10 minutes -------------------------------------------------
+19:00:00 | Main Gate | bat=100 pos=40,60 | Main gate is open, no vehicle present
+19:05:00 | Main Gate | | Main gate still open, no vehicle present
+19:10:00 | Main Gate | | Main gate left open, no vehicle present
+
+# ---- Sortie 11: 22:28 the hooded person from midnight comes back and climbs the fence -----------------
+22:28:00 | Perimeter Fence | bat=100 pos=120,-60 | Person in dark hoodie approaching perimeter fence from the street
+22:28:30 | Perimeter Fence | | Person in dark hoodie crouching near perimeter fence, looking around
+22:29:00 | Perimeter Fence | | Person in dark hoodie climbing over perimeter fence into backyard
+22:29:30 | Backyard | pos=-30,25 | Person in dark hoodie running across backyard toward shed
+
+# ---- Sortie 12: 23:40 fire safety event -------------------------------------------------------------
+23:40:00 | Shed | bat=100 pos=-45,70 | Smoke rising from the shed
+23:40:30 | Shed | | Smoke and flames visible at shed
