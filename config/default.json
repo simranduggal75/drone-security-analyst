@@ -1,0 +1,33 @@
+{
+  "property_name": "Maple Street Residence",
+  "night": {"start": "22:00", "end": "05:00"},
+  "loiter_seconds_night": 60,
+  "loiter_seconds_day": 300,
+  "loiter_max_frame_gap_seconds": 180,
+  "visit_gap_seconds": 900,
+  "repeat_visit_threshold": 2,
+  "gate_open_seconds": 600,
+  "alert_cooldown_seconds": {
+    "after_hours_presence": 1800,
+    "loitering": 600,
+    "repeat_visitor": 3600,
+    "intrusion": 300,
+    "suspicious_behaviour": 600,
+    "hazard": 900,
+    "gate_left_open": 3600,
+    "low_battery": 1800,
+    "altitude_violation": 600,
+    "geofence_breach": 600,
+    "gps_lost": 600
+  },
+  "telemetry_limits": {
+    "battery_warning_pct": 20,
+    "battery_critical_pct": 10,
+    "min_alt_m": 5,
+    "max_alt_m": 60,
+    "geofence_radius_m": 150
+  },
+  "known_entities": ["veh:silver-honda-civic"],
+  "known_plates": [],
+  "window_size": 20
+}
