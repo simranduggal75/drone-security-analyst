@@ -1,0 +1,30 @@
+[02:00:00] frame 1    Main Gate        alt 30m bat 24%  | Red Toyota Camry (parked)
+    LOG    Red Toyota Camry spotted at Main Gate, 02:00
+    ALERT  [WARNING] Red Toyota Camry detected at Main Gate after hours, 02:00
+           -> Verify against the visitor/vendor schedule; if unexpected, send the drone for a closer pass and notify the on-call guard.
+[02:00:30] frame 2    Main Gate        alt 30m bat 19%  | Person (black jacket) (suspicious), Red Toyota Camry (parked)
+    LOG    Person (black jacket) spotted at Garage, 02:00
+    LOG    Person (black jacket) behaving suspiciously at Garage, 02:00
+    ALERT  [HIGH] Person (black jacket) detected at Garage after hours, 02:00
+           -> Verify against the visitor/vendor schedule; if unexpected, send the drone for a closer pass and notify the on-call guard.
+    ALERT  [HIGH] Suspicious behaviour at Garage, 02:00: "Man in black jacket peering at the garage"
+           -> Escalate to the on-call guard, move the drone closer for identification, and prepare to escalate if behaviour continues.
+    ALERT  [WARNING] Drone battery low (19%), 02:00
+           -> Return the drone to the dock to charge; reschedule the remaining patrol legs.
+[02:01:00] frame 3    Garage           alt 30m bat 19%  | Person (black jacket) (suspicious)
+[02:01:30] frame 4    Garage           alt 30m bat 9%  | Person (black jacket) (intrusion)
+    LOG    Person (black jacket) attempting to breach the perimeter at Garage, 02:01
+    ALERT  [CRITICAL] Possible intrusion at Garage, 02:01: "Man in black jacket forcing the door at garage"
+           -> Treat as a break-in attempt: alert security and police dispatch now, keep the drone tracking the subject, preserve footage.
+    ALERT  [CRITICAL] Drone battery critical (9%), 02:01
+           -> Return the drone to the dock to charge; reschedule the remaining patrol legs.
+[02:02:00] frame 5    Shed             alt 30m bat 9%  | Smoke (none)
+    LOG    Smoke detected at Shed, 02:02
+    ALERT  [CRITICAL] Smoke detected at Shed, 02:02
+           -> Possible fire/hazard: notify the property owner and emergency services immediately; do not send people into the area.
+[02:02:30] frame 6    Shed             alt 30m bat 9%  | Smoke (none), Fire (none)
+    LOG    Fire detected at Shed, 02:02
+    ALERT  [CRITICAL] Fire detected at Shed, 02:02
+           -> Possible fire/hazard: notify the property owner and emergency services immediately; do not send people into the area.
+
+Processed 6 frames in 0.02s (304 fps, p95 11.12 ms/frame): 6 log events, 8 alerts. Index saved to outputs\emergency.db

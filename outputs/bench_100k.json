@@ -1,0 +1,52 @@
+{
+  "frames": 100000,
+  "ingest_seconds": 137.66,
+  "ingest_fps": 726.4,
+  "latency_ms_p50": 0.855,
+  "latency_ms_p95": 2.71,
+  "latency_ms_p99": 6.817,
+  "alerts_raised": 12065,
+  "events_logged": 66363,
+  "tracked_entities": 16,
+  "db_size_mb": 54.4,
+  "python_peak_mb": 3.4,
+  "tracker_entities_at_checkpoints": [
+    {
+      "frames": 25000,
+      "entities": 16,
+      "window": 20
+    },
+    {
+      "frames": 50000,
+      "entities": 16,
+      "window": 20
+    },
+    {
+      "frames": 75000,
+      "entities": 16,
+      "window": 20
+    },
+    {
+      "frames": 100000,
+      "entities": 16,
+      "window": 20
+    }
+  ],
+  "query_median_ms": {
+    "text 'truck' (FTS5, limit 200)": 22.05,
+    "kind=person AND night window": 50.97,
+    "single entity history": 27.58,
+    "time range (one hour)": 1.21,
+    "list all alerts (~12k rows)": 72.34,
+    "one-line video summary": 141.67
+  },
+  "index_rows": {
+    "frames": 100000,
+    "detections": 56996,
+    "entities": 16,
+    "events": 66363,
+    "alerts": 12065,
+    "first_ts": "2026-01-01T00:00:00",
+    "last_ts": "2026-02-04T17:19:30"
+  }
+}
