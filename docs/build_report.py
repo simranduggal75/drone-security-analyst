@@ -231,10 +231,19 @@ lf = ROOT / "docs" / "video_links.txt"
 if lf.exists():
     links = [l.strip() for l in lf.read_text(encoding="utf-8").splitlines() if l.strip()]
 story += [p("9. Demo videos", H1),
-          p("Screen recordings with voiceover, following <font name='Courier'>docs/demo_script.md</font>: (1) design and architecture, (2) video "
-            "processing, logs and real-time alerts, (3) context summaries and agent follow-ups, (4) the frame index, (5) tests, emergency "
-            "scenario and scalability.")]
-story += bullets([escape(l) for l in links]) if links else [p("<b>[Video links to be added here before submission]</b> - create "
+          p("One screen recording with voiceover (about 8.5 minutes), following <font name='Courier'>docs/demo_script.md</font>. It covers, in order: "
+            "(1) design and architecture, (2) the test suite, (3) video processing with logs and real-time alerts, (4) the two bonus features: "
+            "one-sentence video summary and follow-up questions, (5) the frame-by-frame index, (6) the emergency scenario and the scalability test.")]
+def _link(line):
+    """'Title: https://...' -> text plus a clickable link."""
+    i = line.find("http")
+    if i < 0:
+        return escape(line)
+    url = line[i:].strip()
+    return f"{escape(line[:i].strip())} <link href='{escape(url)}' color='#1d4ed8'>{escape(url)}</link>"
+
+
+story += bullets([_link(l) for l in links]) if links else [p("<b>[Video links to be added here before submission]</b> - create "
                                                               "<font name='Courier'>docs/video_links.txt</font> with one 'Title: URL' per line and re-run "
                                                               "<font name='Courier'>python docs/build_report.py</font>.", B)]
 
